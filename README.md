@@ -39,3 +39,4 @@ K230的RESET和BOOT管脚是固定1.8V电平。
 <img width="1007" height="597" alt="图片" src="https://github.com/user-attachments/assets/2ec7d669-bac4-46c9-be9e-f6d93f5ff500" />
 
 
+release中上传了交互式BOM，可以便于查看3D PCB和器件信息
