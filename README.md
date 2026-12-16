@@ -1,6 +1,8 @@
 FT2232HQ为双通道USB转JTAG、串口、SPI、I2C、GPIO等功能
 使用python库可灵活使用
+
 https://pypi.org/project/pyftdi/
+
 https://github.com/eblot/pyftdi
 
 硬件设计上，
