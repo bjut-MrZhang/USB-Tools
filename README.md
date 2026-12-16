@@ -1,4 +1,4 @@
-FT2232HQ为双通道USB转JTAG、串口、SPI、I2C、GPIO等功能
+<img width="1187" height="556" alt="图片" src="https://github.com/user-attachments/assets/2e17572a-10cb-480d-bb5d-2338efce6371" />FT2232HQ为双通道USB转JTAG、串口、SPI、I2C、GPIO等功能
 使用python库可灵活使用
 
 https://pypi.org/project/pyftdi/
@@ -15,7 +15,10 @@ I2C模式，需在外部引脚短接TDO和TDI实现，需连接TCK作为SCL,TDO�
 UART模式，只有RTS和CTS，无DTR
 
 
+JTAG模式板载了EEPROM，可烧录Digilent 的xilinx 调试器信息，用于vivado识别。
+
 <img width="341" height="755" alt="图片" src="https://github.com/user-attachments/assets/beb80e47-5a49-4919-81b5-b327144cf4bc" />
+
 
 
 连接器定义
